@@ -1,0 +1,1 @@
+{"name":"mavo-booking","private":true,"type":"module","scripts":{"build":"node setup.mjs"},"dependencies":{"@neondatabase/serverless":"^1.0.0"}}

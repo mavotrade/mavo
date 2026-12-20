@@ -1,0 +1,1 @@
+{"buildCommand": "npm run build", "outputDirectory": "public", "framework": null, "rewrites": [{"source": "/admin", "destination": "/api/admin?view=dashboard"}, {"source": "/buy", "destination": "/index.html"}]}
